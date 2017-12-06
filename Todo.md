@@ -1,8 +1,9 @@
 1. Ride Management (Dwayne)
-2. User Management (Jeffrey) - Completed
-3. Registration Front End
-4. User RSVP
-5. Front & Backend Validation (Deferred)
-6. Admin & User Homepage
-7. Mailing (Ramya)
-8. Error Pages (Jeffrey) - Completed
+1. User Management (Jeffrey) - Completed
+1. Registration Front End
+1. User RSVP
+1. Front & Backend Validation (Deferred)
+1. Admin
+1. User Homepage
+1. Mailing (Ramya)
+1. Error Pages (Jeffrey) - Completed
