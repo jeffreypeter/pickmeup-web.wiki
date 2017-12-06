@@ -11,8 +11,8 @@
 1. Mailing (Ramya)
 
 ### Completed
-1. Error Pages (Jeffrey)
-1. User Management (Jeffrey)
+[x] Error Pages (Jeffrey)
+[x] User Management (Jeffrey)
 
 ### Deferred
-1. Front & Backend Validation (Deferred)
+[ ] Front & Backend Validation (Deferred)
