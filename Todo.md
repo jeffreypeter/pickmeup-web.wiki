@@ -1,5 +1,5 @@
 1. Ride Management (Dwayne)
-2. User Management (Jeffrey)
+2. User Management (Jeffrey) - Completed
 3. Registration Front End
 4. User RSVP
 5. Front & Backend Validation (Deferred)
