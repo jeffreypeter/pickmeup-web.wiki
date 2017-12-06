@@ -3,10 +3,10 @@
 1. Registration Front End (Jeffrey)
 1. User RSVP - (Waiting Dwayne)
 1. Admin Homepage - (Waiting Dwayne)
-* Users
-* Events
-* Action Required
-* PicksCompleted
+ * Users
+ * Events
+ * Action Required
+ * PicksCompleted
 1. User Homepage - (Waiting Dwayne)
 1. Mailing (Ramya)
 
