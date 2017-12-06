@@ -9,7 +9,7 @@
    * PicksCompleted
 1. User Homepage - (Waiting Dwayne)
 1. Mailing (Ramya)
-1. Datepickers & AutoComplete for forms (<font color="red">Anyone interested ?</font>)
+1. Datepickers & AutoComplete for forms (<span style="color:red">Anyone interested ?</span>)
 
 ### Completed
 - [x] Error Pages (Jeffrey)
