@@ -9,6 +9,7 @@
    * PicksCompleted
 1. User Homepage - (Waiting Dwayne)
 1. Mailing (Ramya)
+1. Datepickers & AutoComplete for forms (Anyone interested ?)
 
 ### Completed
 - [x] Error Pages (Jeffrey)
