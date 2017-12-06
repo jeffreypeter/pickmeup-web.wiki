@@ -3,7 +3,7 @@
 1. Registration Front End
 1. User RSVP
 1. Front & Backend Validation (Deferred)
-1. Admin
+1. Admin Homepage
 1. User Homepage
 1. Mailing (Ramya)
 1. Error Pages (Jeffrey) - Completed
