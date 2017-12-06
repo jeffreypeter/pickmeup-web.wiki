@@ -6,4 +6,7 @@
 1. Admin Homepage
 1. User Homepage
 1. Mailing (Ramya)
-1. Error Pages (Jeffrey) - Completed
+
+
+### Completed
+1. Error Pages (Jeffrey)
