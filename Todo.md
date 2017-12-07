@@ -9,8 +9,9 @@
 - [x] Ride Management - CRUD
 - [x] Datepickers - JS
 - [x] DataTables - JS
-- [x] Bootstrap - CSS, JS
+- [x] Bootstrap 3 - CSS, JS
 - [x] Moment - JS
+- [x] Font-awesome - CSS
 - [x] Database Automation - Migration & Seeding
 
 ## Pending
