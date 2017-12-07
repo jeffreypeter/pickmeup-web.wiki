@@ -20,7 +20,7 @@
 - [x] Bootstrap 3 - CSS, JS
 - [x] Moment - JS
 - [x] Font-awesome - CSS
-- [x] Database Automation - Migration & Seeding
+- [x] MySQL - Migration & Seeding PHP
 
 ## Pending
 - [ ] Mailing
