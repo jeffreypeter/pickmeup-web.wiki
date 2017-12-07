@@ -2,6 +2,7 @@
 - [x] Role Based Login
 - [x] Registration
 - [x] Login
+- [x] User Profile Update
 - [x] Basic dashboard feature
 - [x] Error Pages
 - [x] User Management - CRUD
@@ -15,6 +16,7 @@
 - [x] Database Automation - Migration & Seeding
 
 ## Pending
+- [ ] Reseting Password
 - [ ] User Actions
    * RSVP
 - [ ] Driver Action
@@ -24,6 +26,7 @@
    * Picks Completed
 - [ ] User Homepage
 - [ ] Mailing (Ramya)
+
 
 ## Deferred
 - [ ] Front - Parsley JS 
