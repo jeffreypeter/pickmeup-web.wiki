@@ -13,6 +13,7 @@
 - [x] Role Based Login
 - [x] Registration
 - [x] Login
+- [x] Basic dashboard feature
 - [x] Error Pages
 - [x] User Management - CRUD
 - [x] Event Management - CRUD
@@ -21,8 +22,8 @@
 - [x] DataTables - JS
 - [x] Bootstrap - CSS, JS
 - [x] Moment - JS
-- [x] Basic dashboard feature
 - [x] Database Automation - Migration & Seeding
 
 ### Deferred
-- [ ] Front & Backend Validation (Deferred)
+- [ ] Front - Parsley JS 
+- [ ] Backend Validation (Deferred)
