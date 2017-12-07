@@ -13,6 +13,8 @@
 - [x] Ride Management - CRUD
 
 ## Technologies
+- [x] Laravel 5.4 - PHP
+- [x] JQuery
 - [x] Datepickers - JS
 - [x] DataTables - JS
 - [x] Bootstrap 3 - CSS, JS
