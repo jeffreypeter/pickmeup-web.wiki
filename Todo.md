@@ -8,6 +8,8 @@
 - [x] User Management - CRUD
 - [x] Event Management - CRUD
 - [x] Ride Management - CRUD
+
+## Technologies
 - [x] Datepickers - JS
 - [x] DataTables - JS
 - [x] Bootstrap 3 - CSS, JS
