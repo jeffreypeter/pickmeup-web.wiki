@@ -1,15 +1,4 @@
-## Pending
-- [ ] User Actions
-   * RSVP
-- [ ] Driver Action
-   * Ride Status Update
-- [ ] Admin Homepage - More information
-   * Action Required
-   * Picks Completed
-- [ ] User Homepage
-- [ ] Mailing (Ramya)
-
-### Completed
+## Completed
 - [x] Role Based Login
 - [x] Registration
 - [x] Login
@@ -24,6 +13,19 @@
 - [x] Moment - JS
 - [x] Database Automation - Migration & Seeding
 
-### Deferred
+## Pending
+- [ ] User Actions
+   * RSVP
+- [ ] Driver Action
+   * Ride Status Update
+- [ ] Admin Homepage - More information
+   * Action Required
+   * Picks Completed
+- [ ] User Homepage
+- [ ] Comfirmation Popup 
+- [ ] Mailing (Ramya)
+
+
+## Deferred
 - [ ] Front - Parsley JS 
 - [ ] Backend Validation (Deferred)
