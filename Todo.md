@@ -17,6 +17,8 @@
 
 ## Pending
 - [ ] Reseting Password
+- [ ] Mailing
+   * Account Confirmation
 - [ ] User Actions
    * RSVP
 - [ ] Driver Action
@@ -25,7 +27,7 @@
    * Action Required
    * Picks Completed
 - [ ] User Homepage
-- [ ] Mailing (Ramya)
+
 
 
 ## Deferred
