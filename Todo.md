@@ -1,20 +1,26 @@
-## Demo - Thursday
-1. Ride Management (Dwayne)
-1. Registration Front End (Jeffrey)
-1. User RSVP
-   * Action
-1. Admin Homepage
-   * Users
-   * Events
+## Pending
+- [ ] User Actions
+   * RSVP
+- [ ] Driver Action
+   * Ride Status Update
+- [ ] Admin Homepage - More information
    * Action Required
-   * PicksCompleted
-1. User Homepage - (Waiting Dwayne)
-1. Mailing (Ramya)
-1. AutoComplete for forms (<span style="color:red">Anyone interested ?</span>)
+   * Picks Completed
+- [ ] User Homepage
+- [ ] Mailing (Ramya)
 
 ### Completed
-- [x] Error Pages (Jeffrey)
-- [x] User Management (Jeffrey)
-- [x] Datepickers (Jeffrey)
+- [x] Role Based Login
+- [x] Registration
+- [x] Rider View
+- [x] Error Pages
+- [x] User Management
+- [x] DataTables
+- [x] Event Management
+- [x] Ride Management
+- [x] Basic dashboard feature
+- [x] Datepickers
+- [x] Database Automation - Migration & Seeding
+
 ### Deferred
 - [ ] Front & Backend Validation (Deferred)
