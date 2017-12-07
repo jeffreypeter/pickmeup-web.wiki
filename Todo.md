@@ -23,10 +23,9 @@
    * Action Required
    * Picks Completed
 - [ ] User Homepage
-- [ ] Comfirmation Popup 
 - [ ] Mailing (Ramya)
-
 
 ## Deferred
 - [ ] Front - Parsley JS 
+- [ ] Comfirmation Popup 
 - [ ] Backend Validation (Deferred)
