@@ -21,14 +21,12 @@
    * Account Confirmation
 - [ ] User Actions
    * RSVP
-- [ ] Driver Action
+- [ ] Driver Action - Initiated, In-Progress, Issues
    * Ride Status Update
 - [ ] Admin Homepage - More information
    * Action Required
    * Picks Completed
 - [ ] User Homepage
-
-
 
 ## Deferred
 - [ ] Front - Parsley JS 
