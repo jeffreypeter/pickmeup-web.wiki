@@ -5,6 +5,9 @@
 - [x] User Profile Update
 - [x] Basic dashboard feature
 - [x] Error Pages
+- [x] Dashboard
+   * Admin
+   * User
 - [x] User Management - CRUD
 - [x] Event Management - CRUD
 - [x] Ride Management - CRUD
@@ -18,17 +21,16 @@
 - [x] Database Automation - Migration & Seeding
 
 ## Pending
-- [ ] Reseting Password
 - [ ] Mailing
    * Account Confirmation
+   * Reseting Password
 - [ ] User Actions
    * RSVP
-- [ ] Driver Action - Initiated, In-Progress, Issues
-   * Ride Status Update
-- [ ] Admin Homepage - More information
-   * Action Required
-   * Picks Completed
-- [ ] User Homepage
+- [ ] Driver Action
+   * Ride Status Update - Initiated, In-Progress, Issues
+- [ ] Admin Homepage elements - More information
+   * Action, Picks status
+- [ ] User Homepage elements
 
 ## Deferred
 - [ ] Front - Parsley JS 
