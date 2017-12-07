@@ -12,14 +12,16 @@
 ### Completed
 - [x] Role Based Login
 - [x] Registration
-- [x] Rider View
+- [x] Login
 - [x] Error Pages
-- [x] User Management
-- [x] DataTables
-- [x] Event Management
-- [x] Ride Management
+- [x] User Management - CRUD
+- [x] Event Management - CRUD
+- [x] Ride Management - CRUD
+- [x] Datepickers - JS
+- [x] DataTables - JS
+- [x] Bootstrap - CSS, JS
+- [x] Moment - JS
 - [x] Basic dashboard feature
-- [x] Datepickers
 - [x] Database Automation - Migration & Seeding
 
 ### Deferred
