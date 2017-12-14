@@ -11,6 +11,9 @@
 - [x] User Management - CRUD
 - [x] Event Management - CRUD
 - [x] Ride Management - CRUD
+- [x] Front - Parsley JS 
+- [x] User Actions
+   * RSVP
 
 ## Technologies
 - [x] Laravel 5.4 - PHP
@@ -26,8 +29,7 @@
 - [ ] Mailing
    * Account Confirmation
    * Reseting Password
-- [ ] User Actions
-   * RSVP
+
 - [ ] Driver Action
    * Ride Status Update - Initiated, In-Progress, Issues
 - [ ] Admin Homepage elements - More information
@@ -35,6 +37,5 @@
 - [ ] User Homepage elements
 
 ## Deferred
-- [ ] Front - Parsley JS 
 - [ ] Comfirmation Popup 
 - [ ] Backend Validation (Deferred)
